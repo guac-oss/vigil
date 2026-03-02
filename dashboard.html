@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard – Vigil</title>
+  <style>
+    body {margin:0; font-family:Arial, sans-serif; line-height:1.6; color:#333; background:#fafafa;}
+    header {background:#ffffff; padding:20px; box-shadow:0 2px 4px rgba(0,0,0,0.1);}    
+    nav ul {list-style:none; margin:0; padding:0; display:flex; justify-content:center; align-items:center;}
+    nav li {margin:0 15px;}
+    nav a {text-decoration:none; color:#007bff; font-weight:bold;}
+    nav a:hover {text-decoration:underline;}
+    main {max-width:960px; margin:40px auto; padding:0 20px; background:#fff; border-radius:8px; box-shadow:0 2px 4px rgba(0,0,0,0.1);}    
+    main h1 {margin-top:0; color:#333; padding-top:20px;}
+    .chart-container {position:relative; height:400px; width:100%; margin:40px 0;}    
+    footer {background:#333; color:#fff; text-align:center; padding:20px; margin-top:40px;}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Dashboard</h1>
+    <p>This prototype dashboard visualises sample data from our synthetic accelerometer dataset. In the future, this page will summarise your dog’s activity, rest and stress patterns in real time.</p>
+    <div class="chart-container">
+      <canvas id="stateChart"></canvas>
+    </div>
+  </main>
+  <footer>
+    &copy; 2026 Vigil. All rights reserved.
+  </footer>
+
+  <!-- Load Chart.js from CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script>
+    // Data representing counts of behavioural states from the synthetic dataset
+    const stateData = {
+      labels: ['Calm', 'Restless', 'Distress'],
+      datasets: [{
+        label: 'Number of Samples',
+        data: [4730, 360, 910],
+        backgroundColor: [
+          'rgba(75, 192, 192, 0.6)',
+          'rgba(255, 206, 86, 0.6)',
+          'rgba(255, 99, 132, 0.6)'
+        ],
+        borderColor: [
+          'rgba(75, 192, 192, 1)',
+          'rgba(255, 206, 86, 1)',
+          'rgba(255, 99, 132, 1)'
+        ],
+        borderWidth: 1
+      }]
+    };
+
+    const config = {
+      type: 'bar',
+      data: stateData,
+      options: {
+        responsive: true,
+        scales: {
+          y: {
+            beginAtZero: true,
+            title: {
+              display: true,
+              text: 'Count'
+            }
+          }
+        }
+      }
+    };
+
+    // Render the chart after the page loads
+    window.addEventListener('load', () => {
+      const ctx = document.getElementById('stateChart').getContext('2d');
+      new Chart(ctx, config);
+    });
+  </script>
+</body>
+</html>

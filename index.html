@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vigil - Know Your Dog is Okay</title>
+  <style>
+    body {margin:0; font-family:Arial, sans-serif; line-height:1.6; color:#333; background:#fafafa;}
+    header {background:#ffffff; padding:20px; box-shadow:0 2px 4px rgba(0,0,0,0.1);}    
+    nav ul {list-style:none; margin:0; padding:0; display:flex; justify-content:center; align-items:center;}
+    nav li {margin:0 15px;}
+    nav a {text-decoration:none; color:#007bff; font-weight:bold;}
+    nav a:hover {text-decoration:underline;}
+    .hero {text-align:center; padding:20px 20px 40px;}
+    .hero img {width:150px; height:auto; margin-bottom:20px;}
+    h1 {font-size:2.5em; margin-bottom:0; color:#333;}
+    p.lead {font-size:1.2em; color:#555; margin-top:0.5em;}
+    section {padding:40px 20px; max-width:960px; margin:auto;}
+    .features {display:flex; flex-wrap:wrap; justify-content:space-between; margin-top:20px;}
+    .feature {flex:1 0 45%; margin:10px; background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 4px rgba(0,0,0,0.1);}
+    .feature h3 {margin-top:0; color:#007bff;}
+    footer {background:#333; color:#fff; text-align:center; padding:20px; margin-top:40px;}
+    .cta {text-align:center; margin-top:40px;}
+    .cta button {background:#007bff; color:#fff; padding:10px 30px; border:none; border-radius:4px; font-size:1em; cursor:pointer; transition: background 0.2s ease;}
+    .cta button:hover {background:#0056b3;}
+
+    /* Form styles for waitlist signup */
+    form.signup {
+      display:flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 20px;
+    }
+    form.signup input {
+      width: 80%;
+      max-width: 400px;
+      padding: 10px;
+      margin: 5px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 1em;
+    }
+    form.signup button {
+      background: #007bff;
+      color: #fff;
+      padding: 10px 30px;
+      border: none;
+      border-radius: 4px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+    form.signup button:hover {
+      background: #0056b3;
+    }
+
+    /* Wrapper for embedded Google Form */
+    .iframe-wrapper {
+      width: 100%;
+      max-width: 600px;
+      margin: 20px auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <!-- Hero image: updated to use a cocker spaniel illustration -->
+      <img src="cocker_spaniel.png" alt="Cocker spaniel illustration">
+      <h1>Know Your Dog Is Okay</h1>
+      <p class="lead">Vigil learns your dog's normal behaviour and alerts you when something is off.</p>
+    </div>
+  </header>
+  <section>
+    <h2>Why Vigil?</h2>
+    <p>Leaving your dog at home shouldn't be stressful. Vigil gives you peace of mind by monitoring your dog's activity and wellbeing, even when you're away.</p>
+    <div class="features">
+      <div class="feature">
+        <h3>Baseline Intelligence</h3>
+        <p>We build a personalised profile for each dog by learning their daily rhythms and routines.</p>
+      </div>
+      <div class="feature">
+        <h3>Smart Alerts</h3>
+        <p>Receive clear notifications when your dog becomes restless or distressed, along with practical suggestions.</p>
+      </div>
+      <div class="feature">
+        <h3>Calm Assist</h3>
+        <p>Trigger a gentle vibration or guided routine from your phone to help your pup relax.</p>
+      </div>
+      <div class="feature">
+        <h3>Simple Insights</h3>
+        <p>Check at a glance whether your dog is calm, restless or in distress, and track trends over time.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>1&nbsp;&nbsp;Clip</h3>
+        <p>Attach the lightweight Vigil device to your dog’s collar or harness. It’s designed for comfort and durability.</p>
+      </div>
+      <div class="feature">
+        <h3>2&nbsp;&nbsp;Learn</h3>
+        <p>Vigil establishes a baseline by observing your dog’s normal patterns of sleep, movement and behaviour.</p>
+      </div>
+      <div class="feature">
+        <h3>3&nbsp;&nbsp;Monitor</h3>
+        <p>The system continuously compares live data against the baseline and listens for signs of restlessness or distress.</p>
+      </div>
+      <div class="feature">
+        <h3>4&nbsp;&nbsp;Alert</h3>
+        <p>If something deviates from normal, Vigil notifies you with actionable insights and calming techniques.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Join the waitlist</h2>
+    <p>We’re working hard to bring Vigil to dog lovers everywhere. Sign up below and we’ll let you know when pre‑orders open.</p>
+    <!-- Waitlist signup via Google Form embedded inline -->
+    <div class="iframe-wrapper">
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfMhPzooVHCM5RkFzW3-ZiKMcfP5EsCe0hIY8WEkbEUjGYtA/viewform?embedded=true" width="100%" height="650" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+    </div>
+  </section>
+  <footer>
+    &copy; 2026 Vigil. All rights reserved.
+  </footer>
+</body>
+</html>
